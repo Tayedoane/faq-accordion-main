@@ -1,0 +1,82 @@
+*, *:before, *:after {
+ box-sizing:border-box;
+}
+
+@font-face {
+ font-family: WorkSans;
+ src: url(./assets/fonts/WorkSans-VariableFont_wght.ttf);
+
+}
+
+html {
+ font-family: WorkSans;
+ color: hsl(292, 42%, 14%)
+}
+
+
+body {
+ background: hsl(275, 100%, 97%);
+ background-image: url(./assets/images/background-pattern-desktop.svg);
+
+ background-size: 100% auto;
+ background-origin: border-box;
+ background-repeat: no-repeat;
+}
+
+.faq-box {
+ border: 1px solid red;
+ background-color: white;
+ margin: auto;
+ margin-top: 10%;
+ border-radius: 1%;
+ box-shadow: 10px 7px 13px -2px rgba(0,0,0,0.61);
+ 
+}
+
+
+.header-container {
+ display: flex;
+}
+
+
+.faq-box img {
+ margin-right: 3%;
+}
+
+.faq-tab {
+ border: 1px solid burlywood;
+}
+
+.top-tab {
+ border: 1px solid orange;
+ display: flex;
+ align-items: center;
+}
+
+.top-tab:hover {
+ color: #cb7ef7;
+}
+
+.plus-button {
+ margin-left: 5%;
+ width: 5%;
+ height: 5%
+
+}
+
+.bottom-tab {
+ border: 1px solid purple;
+ display: none;
+}
+
+@media (min-width: 960px){
+ html {
+  font-size: 28px;
+ }
+
+ .faq-box {
+  max-width: 1020px;
+ }
+
+}
+
